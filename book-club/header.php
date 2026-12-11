@@ -1,4 +1,4 @@
-<?php require_once __DIR__ . '/auth.php'; ?>
+<?php require_once __DIR__ . '/includes/auth.php'; ?>
 <!doctype html>
 <html lang="ru">
 <head>

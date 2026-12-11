@@ -1,5 +1,5 @@
 <?php
-require_once __DIR__ . '/auth.php';
+require_once __DIR__ . '/includes/auth.php';
 $user = requireAuth();
 $pageTitle = 'Личный кабинет';
 require __DIR__ . '/header.php';
